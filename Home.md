@@ -1,4 +1,4 @@
-# H1 Welcome to the MaskRabbit wiki!
+# Welcome to the MaskRabbit wiki!
 *Currently under construction*
 
 
