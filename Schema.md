@@ -1,7 +1,7 @@
 # Database Schema
 
 ### Users
-| Name            | Datatype | Details                   | Description
+| Name            | Datatype | Details                   | Description            |
 | --------------- | -------- | ------------------------- | ---------------------- | 
 | id              | integer  | not null, primary         | User's id              |
 | email           | string   | not null, indexed, unique | User's email address   |
@@ -13,23 +13,27 @@
 | updated         | datetime | not null                  | Time user last updated |
 
 ### Tasks
-| Name      | Datatype | Description
-| ----------- | ----------- | -- |
-| id      | Title       |  not null, primary  |
-| category   | Text        | not null |
-| length_of_time   | Text        | not null |
-| date   | Text        | not null |
-| per_hour   | Text        | not null |
-| user_id   | Text        | not null, indexed |
-| tasker_id   | Text        | not null, indexed |
-| description | Text        | not null |
+| Name           | Datatype | Details           | Description                      |
+| -------------- | -------- | ----------------- | -------------------------------- |
+| id             | integer  | not null, primary | Task's id                        |
+| category       | string   | not null          | Task's category                  |
+| length_of_time | integer  | not null          | Task's projected completion time |
+| date           | string   | not null          | Task's date                      |
+| per_hour       | integer  | not null          | Task's cost per hour to user     |
+| user_id        | integer  | not null, indexed | Task's user                      |
+| tasker_id      | integer  | not null, indexed | Task's tasker                    |
+| description    | string   | not null          | Task's description               |
+| created        | datetime | not null          | Time task created                |
+| updated        | datetime | not null          | Time task last updated           |
 
 ### Tasker
-| Name      | Datatype | Description
-| ----------- | ----------- | -- |
-| id     | Title       |  not null  |
-| user_id   | Text        | not null, indexed, unique |
-| location   | Text        | not null |
-| available_times   | Text        | not null |
-| available_categories   | Text        | not null |
-| bio   | Text        | not null |
+| Name                 | Datatype | Details                   | Description                                  |
+| -------------------- | -------- | ------------------------- | -------------------------------------------- |
+| id                   | Title    | not null, primary         | Tasker's id                                  |
+| user_id              | Text     | not null, indexed, unique | Tasker's connected user profile              |
+| location             | Text     | not null                  | Tasker's location                            |
+| available_times      | Text     | not null                  | Tasker's available times from list           |
+| available_categories | Text     | not null                  | Tasker's categories they are willing to work |
+| bio                  | Text     | not null                  | Tasker's biography                           |
+| created              | datetime | not null                  | Time tasker created                          |
+| updated              | datetime | not null                  | Time tasker last updated                     |
