@@ -21,19 +21,19 @@
 | date           | string   | not null          | Task's date                      |
 | per_hour       | integer  | not null          | Task's cost per hour to user     |
 | user_id        | integer  | not null, indexed | Task's user                      |
-| tasker_id      | integer  | not null, indexed | Task's tasker                    |
+| masker_id      | integer  | not null, indexed | Task's masker                    |
 | description    | string   | not null          | Task's description               |
 | created        | datetime | not null          | Time task created                |
 | updated        | datetime | not null          | Time task last updated           |
 
-### Tasker
+### Masker
 | Name                 | Datatype | Details                   | Description                                  |
 | -------------------- | -------- | ------------------------- | -------------------------------------------- |
-| id                   | Title    | not null, primary         | Tasker's id                                  |
-| user_id              | Text     | not null, indexed, unique | Tasker's connected user profile              |
-| location             | Text     | not null                  | Tasker's location                            |
-| available_times      | Text     | not null                  | Tasker's available times from list           |
-| available_categories | Text     | not null                  | Tasker's categories they are willing to work |
-| bio                  | Text     | not null                  | Tasker's biography                           |
-| created              | datetime | not null                  | Time tasker created                          |
-| updated              | datetime | not null                  | Time tasker last updated                     |
+| id                   | Title    | not null, primary         | Masker's id                                  |
+| user_id              | Text     | not null, indexed, unique | Masker's connected user profile              |
+| location             | Text     | not null                  | Masker's location                            |
+| available_times      | Text     | not null                  | Masker's available times from list           |
+| available_categories | Text     | not null                  | Masker's categories they are willing to work |
+| bio                  | Text     | not null                  | Masker's biography                           |
+| created              | datetime | not null                  | Time masker created                          |
+| updated              | datetime | not null                  | Time masker last updated                     |
