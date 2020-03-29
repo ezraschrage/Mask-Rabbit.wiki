@@ -10,7 +10,7 @@ User can create an account with username and password. User can also use a demo 
 User can select the task category they would like to reserve, now with social distancing options!
 ## 5. Task Details
 User can enter one or two addresses required for the task, a short description of the task, the approximate amount of time the task will take, and any relevant items required for the task.
-## 6. Select Tasker
-User can select from a list of rabbits wearing protective to help with their task. They can further select a date and preferred time.
+## 6. Select Masker
+User can select from a list of rabbits wearing PPE to help with their task. They can further select a date and preferred time.
 ## 7. Confirm order
 User can review all the information they have put in before finalizing their request. They will then see a confirmation page.
