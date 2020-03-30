@@ -17,7 +17,8 @@
 | -------------- | -------- | ----------------- | -------------------------------- |
 | id             | integer  | not null, primary | Task's id                        |
 | category       | string   | not null          | Task's category                  |
-| length_of_time | integer  | not null          | Task's projected completion time |
+| length_of_task | integer  | not null          | Task's projected completion time |
+| start_time     | string   | not null          | Task's start time                |
 | date           | string   | not null          | Task's date                      |
 | per_hour       | integer  | not null          | Task's cost per hour to user     |
 | user_id        | integer  | not null, indexed | Task's user                      |
@@ -32,8 +33,8 @@
 | id                   | Title    | not null, primary         | Masker's id                                  |
 | user_id              | Text     | not null, indexed, unique | Masker's connected user profile              |
 | location             | Text     | not null                  | Masker's location                            |
-| available_times      | Text     | not null                  | Masker's available times from list           |
-| available_categories | Text     | not null                  | Masker's categories they are willing to work |
+| available_times      | Array    | not null                  | Masker's available times                     |
+| available_categories | Array    | not null                  | Masker's categories they are willing to work |
 | bio                  | Text     | not null                  | Masker's biography                           |
 | created              | datetime | not null                  | Time masker created                          |
 | updated              | datetime | not null                  | Time masker last updated                     |
