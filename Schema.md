@@ -32,7 +32,7 @@
 | id                   | integer  | not null, primary         | Masker's id                                  |
 | user_id              | integer  | not null, indexed, unique | Masker's user profile, joins User id         |
 | location             | string   | not null                  | Masker's location                            |
-| available_times      | array    | not null                  | Masker's available times                     |
+| available_days       | array    | not null                  | Masker's available days                      |
 | available_categories | array    | not null                  | Masker's categories they are willing to work |
 | bio                  | string   | not null                  | Masker's biography                           |
 | created              | datetime | not null                  | Time masker created                          |
