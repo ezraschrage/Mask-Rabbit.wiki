@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       1: {
@@ -93,4 +93,4 @@
     description: ["Task must have a description"],
     time: ["Please select a time"]
   }
-}
+}`
