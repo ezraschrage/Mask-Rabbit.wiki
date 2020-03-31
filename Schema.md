@@ -18,8 +18,7 @@
 | id             | integer  | not null, primary | Task's id                        |
 | category       | string   | not null          | Task's category                  |
 | length_of_task | integer  | not null          | Task's projected time, in hours  |
-| start_time     | string   | not null          | Task's start time                |
-| date           | string   | not null          | Task's date                      |
+| date_time      | string   | not null          | Task's date and time             |
 | per_hour       | integer  | not null          | Task's cost per hour to user     |
 | user_id        | integer  | not null, indexed | Task's user, joins User id       |
 | masker_id      | integer  | not null, indexed | Task's masker, joins Masker id   |
