@@ -4,5 +4,5 @@
 
 - [MVP](https://github.com/ezraschrage/Mask-Rabbit/wiki/MVP-List)
 - [Schema](https://github.com/ezraschrage/Mask-Rabbit/wiki/Schema)
-- [Same State](https://github.com/ezraschrage/Mask-Rabbit/wiki/Sample-State)
+- [Sample State](https://github.com/ezraschrage/Mask-Rabbit/wiki/Sample-State)
 
