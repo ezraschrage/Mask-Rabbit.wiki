@@ -1,36 +1,37 @@
 ### Components are:
-- Root
-    - App
-        - NavBar
+
+- `Root`
+    - `App`
+        - `NavBar`
         - Main Components
-        - Footer
+        - `Footer`
 
 Main Components will consist of the following:
 
-- /
-  - Splash
+- `/`
+  - `Splash`
 
-- /login
-    - SessionForm
+- `/login`
+    - `SessionForm`
 
-- /signup
-   - SessionForm
+- `/signup`
+   - `SessionForm`
 
-- /account
-   - TaskIndex
-      -  TaskIndexItem
+- `/account`
+   - `TaskIndex`
+      -  `TaskIndexItem`
 
-- /tasks
-    - /new
-       - TaskForm
-    - /masker
-      -  TaskForm
-       - MaskerIndex
-           - MaskerIndexItem
-    - /date
-       - TaskForm
-           - MaskerIndexItem
-    - /review
-       - TaskForm
-    - /confirm
-        - TaskForm
+- `/tasks`
+    - `/new`
+       - `TaskForm`
+    - `/masker`
+      -  `TaskForm`
+       - `MaskerIndex`
+           - `MaskerIndexItem`
+    - `/date`
+       - `TaskForm`
+           - `MaskerIndexItem`
+    - `/review`
+       - `TaskForm`
+    - `/confirm`
+        - `TaskForm`
