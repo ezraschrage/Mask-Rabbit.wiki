@@ -36,28 +36,26 @@
         id: 1,
         categoryId: 1,
         lengthOfTask: 3,
-        date: 1588262400000, //Date? Time? 
+        date: "'20 Apr 2020 12:00:00 EST"
         perHour: 25,
         userId: 1,
         maskerId: 1,
         description: "Please retrieve my prescription for HCTZ from Duane Reade at Union Square"
         startAddress: "1 Union Square, NY, NY, 11111",
         endAddress: "321 Fake Street, NY, NY 11111",
-        size: "", //??
         vehicleRequirements: "Subway"
       },
       2: {
         id: 2,
         categoryId: 2,
         lengthOfTask: 1,
-        date: 1587407400000,
+        date: "'20 May 2020 17:00:00 EST"
         perHour: 15,
         userId: 2,
         maskerId: 2,
         description: "Please help me hang my new flatscreen in my living room",
         startAddress: "123 Fake Street, NY, NY 11111",
-        endAddress: "", //??
-        size: "", //??
+        endAddress: null,
         vehicleRequirements: "Subway"
       }
     },
