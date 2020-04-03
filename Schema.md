@@ -17,7 +17,7 @@
 | Name           | Datatype | Details           | Description                      |
 | -------------- | -------- | ----------------- | -------------------------------- |
 | id             | integer  | not null, primary | Task's id                        |
-| category_id    | integer  | not null          | Task's category id               |
+| category_id    | integer  | not null          | Task's category id, joins category table |
 | length_of_task | integer  | not null          | Task's projected time, in hours  |
 | date           | integer  | not null          | Task's date                      |
 | time           | string   | not null          | Task's start time                |
@@ -41,14 +41,32 @@
 | created        | datetime | not null          | Time category created            |
 | updated        | datetime | not null          | Time category last updated       |
 
+### Masker_categories
+| Name           | Datatype | Details           | Description                      |
+| -------------- | -------- | ----------------- | -------------------------------- |
+| id             | integer  | not null, primary | Masker category's id             |
+| masker_id      | integer  | not null          | Masker's id, joins masker table  |
+| category_id    | integer  | not null          | Category's id, joins category table |
+| base_rate      | integer  | not null          | Masker's personal dollars per hour for this category |
+| created        | datetime | not null          | Time category created            |
+| updated        | datetime | not null          | Time category last updated       |
+
+### Masker_days
+| Name           | Datatype | Details           | Description                      |
+| -------------- | -------- | ----------------- | -------------------------------- |
+| id             | integer  | not null, primary | Masker day's id                  |
+| masker_id      | integer  | not null          | Masker's id, joins Masker table  |
+| start_time     | datetime | not null          | Masker's start availability      |
+| end_time       | datetime | not null          | Masker's end availability        |
+| created        | datetime | not null          | Time category created            |
+| updated        | datetime | not null          | Time category last updated       |
+
 ### Masker
 | Name                 | Datatype | Details                   | Description                                  |
 | -------------------- | -------- | ------------------------- | -------------------------------------------- |
 | id                   | integer  | not null, primary         | Masker's id                                  |
 | user_id              | integer  | not null, indexed, unique | Masker's user profile, joins User id         |
 | location             | string   | not null                  | Masker's location                            |
-| available_days       | array    | not null                  | Masker's available days                      |
-| available_categories | array    | not null                  | Masker's categories they are willing to work |
 | bio                  | string   | not null                  | Masker's biography                           |
 | created              | datetime | not null                  | Time masker created                          |
 | updated              | datetime | not null                  | Time masker last updated                     |
