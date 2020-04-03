@@ -18,16 +18,14 @@
 | -------------- | -------- | ----------------- | -------------------------------- |
 | id             | integer  | not null, primary | Task's id                        |
 | category_id    | integer  | not null          | Task's category id, joins category table |
-| length_of_task | integer  | not null          | Task's projected time, in hours  |
-| date           | integer  | not null          | Task's date                      |
-| time           | string   | not null          | Task's start time                |
+| length_of_task | integer  | not null          | Task's projected time, in hours, "size" on user side |
+| date           | datetime | not null          | Task's date and start time       |
 | per_hour       | integer  | not null          | Task's cost per hour to user     |
 | user_id        | integer  | not null, indexed | Task's user, joins User id       |
 | masker_id      | integer  | not null, indexed | Task's masker, joins Masker id   |
 | description    | string   | not null          | Task's description               |
 | start_address  | string   | not null          | Task's start address             |
 | end_address    | string   |                   | Task's end address               |
-| size           | string   | not null          | Task's size                      |
 | vehicle_requirements | string | not null      | Task's vehicle requirements      |
 | created        | datetime | not null          | Time task created                |
 | updated        | datetime | not null          | Time task last updated           |
