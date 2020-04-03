@@ -36,11 +36,15 @@
         id: 1,
         categoryId: 1,
         lengthOfTask: 3,
-        date: 1588262400000,
+        date: 1588262400000, //Date? Time? 
         perHour: 25,
         userId: 1,
         maskerId: 1,
         description: "Please retrieve my prescription for HCTZ from Duane Reade at Union Square"
+        startAddress: "1 Union Square, NY, NY, 11111",
+        endAddress: "321 Fake Street, NY, NY 11111",
+        size: "", //??
+        vehicleRequirements: "Subway"
       },
       2: {
         id: 2,
@@ -50,7 +54,11 @@
         perHour: 15,
         userId: 2,
         maskerId: 2,
-        description: "Please help me hang my new flatscreen in my living room"
+        description: "Please help me hang my new flatscreen in my living room",
+        startAddress: "123 Fake Street, NY, NY 11111",
+        endAddress: "", //??
+        size: "", //??
+        vehicleRequirements: "Subway"
       }
     },
     masker: {
@@ -109,11 +117,3 @@
   }
 }
 ```
-          "Assemble a Table or Desk", 
-          "Mount a TV or Mirror", 
-          "Move Boxes via Truck", 
-          "Clean Bathroom or Kitchen", 
-          "Fix a Running Toilet", 
-          "Office or Home Delivery", 
-          "Lift Furniture Upstairs", 
-          "Plant Flowers"
