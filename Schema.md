@@ -46,8 +46,8 @@
 | masker_id      | integer  | not null          | Masker's id, joins masker table  |
 | category_id    | integer  | not null          | Category's id, joins category table |
 | base_rate      | integer  | not null          | Masker's personal dollars per hour for this category |
-| created        | datetime | not null          | Time category created            |
-| updated        | datetime | not null          | Time category last updated       |
+| created        | datetime | not null          | Time masker category created            |
+| updated        | datetime | not null          | Time masker category last updated       |
 
 ### Masker_days
 | Name           | Datatype | Details           | Description                      |
@@ -56,8 +56,8 @@
 | masker_id      | integer  | not null          | Masker's id, joins Masker table  |
 | start_time     | datetime | not null          | Masker's start availability      |
 | end_time       | datetime | not null          | Masker's end availability        |
-| created        | datetime | not null          | Time category created            |
-| updated        | datetime | not null          | Time category last updated       |
+| created        | datetime | not null          | Time masker day's created            |
+| updated        | datetime | not null          | Time masker day's last updated       |
 
 ### Masker
 | Name                 | Datatype | Details                   | Description                                  |
